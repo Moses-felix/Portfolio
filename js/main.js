@@ -301,7 +301,7 @@ function render(){
   document.getElementById('others').innerHTML=OTHERS.map(function(o){return '<div class="oth glass card-glow reveal"><span class="pill">'+L(o.date)+'</span><h4>'+L(o.h)+'</h4><p>'+L(o.p)+'</p>'+tags(o.tags)+'</div>'}).join('');
 
   document.getElementById('certs').innerHTML=CERTS.map(function(c){
-    return '<div class="cert glass card-glow reveal"><span class="seal"><img src="'+c.certImg+'" alt="'+c.t+'" loading="lazy" decoding="async"></span><div><h3>'+c.t+'</h3><p class="by">'+c.by+'</p><span class="got">'+U.obtained+(c.date?' — '+c.date:'')+'</span>'+'<button class="link-btn cert-view-btn" type="button" data-cert-img="'+c.certImg+'" data-cert-title="'+c.t+'">'+U.see_cert+' <span>→</span></button>'+'</div></div>';
+    return '<div class="cert glass card-glow reveal"><button class="seal cert-view-btn" type="button" data-cert-img="'+c.certImg+'" data-cert-title="'+c.t+'" aria-label="'+U.see_cert+' — '+c.t+'"><img src="'+c.certImg+'" alt="" loading="lazy" decoding="async"></button><div><h3>'+c.t+'</h3><p class="by">'+c.by+'</p><span class="got">'+U.obtained+(c.date?' — '+c.date:'')+'</span>'+'<button class="link-btn cert-view-btn" type="button" data-cert-img="'+c.certImg+'" data-cert-title="'+c.t+'">'+U.see_cert+' <span>→</span></button>'+'</div></div>';
   }).join('');
 
   document.getElementById('edu').innerHTML=EDU.map(function(e,i){

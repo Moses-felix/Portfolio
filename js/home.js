@@ -837,6 +837,8 @@
     player.src = src;
     player.controls = true;
     player.autoplay = true;
+    player.volume = 0.2;
+    player.muted = false;
     player.playsInline = true;
     player.setAttribute('controlsList', 'nodownload');
     videoContent.appendChild(player);

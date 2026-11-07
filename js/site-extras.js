@@ -95,8 +95,15 @@
       if (!r.ok) throw new Error(r.status);
       return r.json();
     }).then(function (j) {
+      var count = Number(j.count);
+      if (!Number.isFinite(count)) count = Number(j.count_unique);
+      if (!Number.isFinite(count) || count < 0) throw new Error('Réponse de compteur invalide');
       var n = box.querySelector('[data-count]');
-      if (n && j.count) { n.textContent = j.count; box.hidden = false; }
-    }).catch(function () { /* compteur indisponible : reste masqué */ });
+      if (!n) throw new Error('Élément du compteur introuvable');
+      n.textContent = String(count);
+      box.hidden = false;
+    }).catch(function (err) {
+      console.error('Impossible de récupérer le compteur GoatCounter.', err);
+    });
   }, 1200);
 })();
