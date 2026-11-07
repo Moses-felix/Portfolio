@@ -785,7 +785,8 @@ render();
     ids.forEach(function(id){var s=document.getElementById(id);if(s&&s.offsetTop<=pos)current=id});
     if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)current='contact';
     setBg(current||'hero');toTop.classList.toggle('show',window.scrollY>600);
-    navLinks.forEach(function(a){var on=a.getAttribute('href')==='#'+current;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+    var activeSection=current||'a-propos';
+    navLinks.forEach(function(a){var on=a.getAttribute('href')==='#'+activeSection;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
   }
   window.addEventListener('scroll',spy,{passive:true});window.addEventListener('resize',spy);spy();
 

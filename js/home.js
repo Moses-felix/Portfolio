@@ -241,6 +241,7 @@
   var previewDialog = document.getElementById('previewDialog');
   var previewTitle = document.getElementById('previewTitle');
   var previewImage = document.getElementById('previewImage');
+  var previewClickCount = document.getElementById('previewClickCount');
   var previewContent = document.querySelector('.preview-dialog-content');
   var previewZoomLevel = document.getElementById('previewZoomLevel');
   var previewButtons = document.querySelectorAll('.project-preview');
@@ -256,6 +257,8 @@
 
   var currentPdfButton = null;
   var currentPreviewButton = null;
+  var activePreviewCountId = '';
+  var previewCountRefreshTimer = null;
   var previewZoom = 1;
   var previewMaxZoom = 1;
   var pdfZoom = 1;
@@ -314,6 +317,47 @@
     updatePreviewZoom();
     previewContent.scrollLeft = Math.max(0, (previewContent.scrollWidth - previewContent.clientWidth) / 2);
     previewContent.scrollTop = Math.max(0, (previewContent.scrollHeight - previewContent.clientHeight) / 2);
+  }
+
+  function getPreviewTrackingId(button) {
+    var title = button.getAttribute('data-title') || TEXT[lang].openPreview;
+    return title.toLowerCase().normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-|-$/g, '');
+  }
+
+  function refreshPreviewClickCount(id) {
+    if (!window.SITE_EXTRAS || typeof window.SITE_EXTRAS.getImageClickCount !== 'function') return;
+    window.SITE_EXTRAS.getImageClickCount(id).then(function (count) {
+      if (activePreviewCountId === id) previewClickCount.textContent = String(count);
+    }).catch(function (error) {
+      console.warn('Impossible de charger le nombre de clics de l’image.', error);
+    });
+  }
+
+  function openTrackedPreview(button, imageSrc, imageAlt) {
+    var id = getPreviewTrackingId(button);
+    var title = button.getAttribute(lang === 'en' ? 'data-title-en' : 'data-title') ||
+      button.getAttribute('data-title') || TEXT[lang].openPreview;
+    currentPreviewButton = button;
+    activePreviewCountId = id;
+    previewClickCount.textContent = '0';
+    previewTitle.textContent = title;
+    previewImage.src = imageSrc;
+    previewImage.alt = imageAlt;
+    previewZoom = 1;
+    previewDialog.classList.remove('is-expanded');
+    updateSizeButton(previewDialog, previewSizeButton, TEXT[lang], 'PreviewLabel');
+    lockPageScroll();
+    previewDialog.showModal();
+    updatePreviewZoom();
+    refreshPreviewClickCount(id);
+    if (window.SITE_EXTRAS && typeof window.SITE_EXTRAS.trackImageClick === 'function') {
+      window.SITE_EXTRAS.trackImageClick(id, title);
+    }
+    if (previewCountRefreshTimer) clearTimeout(previewCountRefreshTimer);
+    previewCountRefreshTimer = setTimeout(function () { refreshPreviewClickCount(id); }, 12000);
   }
 
   function applyPdfZoom() {
@@ -741,43 +785,53 @@
 
   previewButtons.forEach(function (button) {
     button.addEventListener('click', function () {
-      currentPreviewButton = button;
       var image = button.querySelector('img');
-      previewTitle.textContent = button.getAttribute(lang === 'en' ? 'data-title-en' : 'data-title') ||
-        button.getAttribute('data-title') || TEXT[lang].openPreview;
-      previewImage.src = image.currentSrc || image.src;
-      previewImage.alt = image.alt;
-      previewZoom = 1;
-      previewDialog.classList.remove('is-expanded');
-      updateSizeButton(previewDialog, previewSizeButton, TEXT[lang], 'PreviewLabel');
-      lockPageScroll();
-      previewDialog.showModal();
-      updatePreviewZoom();
+      openTrackedPreview(button, image.currentSrc || image.src, image.alt);
     });
   });
 
   // Certifications : ouverture de l'image du certificat dans la visionneuse
   document.querySelectorAll('.cert-view').forEach(function (button) {
     button.addEventListener('click', function () {
-      currentPreviewButton = button;
-      previewTitle.textContent = button.getAttribute(lang === 'en' ? 'data-title-en' : 'data-title') || button.getAttribute('data-title');
-      previewImage.src = button.getAttribute('data-cert');
-      previewImage.alt = button.getAttribute('data-title');
-      previewZoom = 1;
-      previewDialog.classList.remove('is-expanded');
-      updateSizeButton(previewDialog, previewSizeButton, TEXT[lang], 'PreviewLabel');
-      lockPageScroll();
-      previewDialog.showModal();
-      updatePreviewZoom();
+      openTrackedPreview(button, button.getAttribute('data-cert'), button.getAttribute('data-title'));
     });
   });
 
   // Projet vidéo : lecture dans une fenêtre (Google Drive ou MP4 local)
   var videoContent = document.getElementById('videoContent');
   var videoTitle = document.getElementById('videoTitle');
+  var videoClickCount = document.getElementById('videoClickCount');
+  var videoZoomLevel = document.getElementById('videoZoomLevel');
+  var zoomOutVideoButton = document.getElementById('zoomOutVideo');
+  var zoomInVideoButton = document.getElementById('zoomInVideo');
+  var recenterVideoButton = document.getElementById('recenterVideo');
+  var activeVideoId = '';
+  var videoZoom = 1;
+  var videoCountRefreshTimer = null;
+  function updateVideoZoom() {
+    var player = videoContent.querySelector('video');
+    if (player) player.style.transform = 'scale(' + videoZoom + ')';
+    videoZoomLevel.textContent = Math.round(videoZoom * 100) + ' %';
+    zoomOutVideoButton.disabled = videoZoom <= .5;
+    zoomInVideoButton.disabled = videoZoom >= 3;
+  }
+  function refreshVideoClickCount(id) {
+    if (!window.SITE_EXTRAS || typeof window.SITE_EXTRAS.getVideoClickCount !== 'function') return;
+    window.SITE_EXTRAS.getVideoClickCount(id).then(function (count) {
+      if (activeVideoId === id) videoClickCount.textContent = String(count);
+    }).catch(function (error) {
+      console.warn('Impossible de charger le nombre de clics de la vidéo.', error);
+    });
+  }
   function openVideo(trigger) {
     var src = trigger.getAttribute('data-video');
-    videoTitle.textContent = trigger.getAttribute(lang === 'en' ? 'data-title-en' : 'data-title') || trigger.getAttribute('data-title');
+    var title = trigger.getAttribute(lang === 'en' ? 'data-title-en' : 'data-title') || trigger.getAttribute('data-title');
+    var id = trigger.getAttribute('data-video-id');
+    videoTitle.textContent = title;
+    activeVideoId = id;
+    videoClickCount.textContent = '0';
+    videoZoom = 1;
+    if (videoCountRefreshTimer) clearTimeout(videoCountRefreshTimer);
     videoContent.innerHTML = '';
     var player = document.createElement('video');
     player.src = src;
@@ -786,14 +840,36 @@
     player.playsInline = true;
     player.setAttribute('controlsList', 'nodownload');
     videoContent.appendChild(player);
+    updateVideoZoom();
     lockPageScroll();
     videoDialog.showModal();
+    refreshVideoClickCount(id);
+    if (window.SITE_EXTRAS && typeof window.SITE_EXTRAS.trackVideoClick === 'function') {
+      window.SITE_EXTRAS.trackVideoClick(id, title);
+    }
+    videoCountRefreshTimer = setTimeout(function () { refreshVideoClickCount(id); }, 12000);
   }
   function closeVideo() {
     if (videoDialog.open) videoDialog.close();
+    activeVideoId = '';
+    if (videoCountRefreshTimer) clearTimeout(videoCountRefreshTimer);
+    videoZoom = 1;
     videoContent.innerHTML = '';
     unlockPageScroll();
   }
+  zoomOutVideoButton.addEventListener('click', function () {
+    videoZoom = Math.max(.5, Math.round((videoZoom - .2) * 10) / 10);
+    updateVideoZoom();
+  });
+  zoomInVideoButton.addEventListener('click', function () {
+    videoZoom = Math.min(3, Math.round((videoZoom + .2) * 10) / 10);
+    updateVideoZoom();
+  });
+  recenterVideoButton.addEventListener('click', function () {
+    videoZoom = 1;
+    videoContent.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
+    updateVideoZoom();
+  });
   document.querySelectorAll('.project-video').forEach(function (trigger) {
     trigger.addEventListener('click', function () { openVideo(trigger); });
     var card = trigger.closest('.project-card');
@@ -946,6 +1022,10 @@
     previewImage.alt = '';
     previewImage.style.removeProperty('width');
     previewImage.style.removeProperty('height');
+    activePreviewCountId = '';
+    if (previewCountRefreshTimer) clearTimeout(previewCountRefreshTimer);
+    previewCountRefreshTimer = null;
+    previewClickCount.textContent = '0';
     previewZoom = 1;
     previewZoomLevel.textContent = '100 %';
     previewContent.classList.remove('is-zoomed');
