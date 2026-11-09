@@ -315,7 +315,7 @@ function render(){
   }).join('');
 
   document.getElementById('ints').innerHTML=INTERESTS.map(function(it){
-    return '<div class="int glass card-glow reveal"><span class="ic">'+ICONS[it.icon]+'</span><h3>'+L(it.t)+'</h3><p>'+L(it.p)+'</p><ul class="tags">'+it.tags.map(function(t,i){return '<li'+(i===0?' class="hot"':'')+'>'+L(t)+'</li>'}).join('')+'</ul></div>';
+    return '<div class="int glass card-glow reveal"><span class="ic">'+ICONS[it.icon]+'</span><h3>'+L(it.t)+'</h3><p>'+L(it.p)+'</p><ul class="tags">'+it.tags.map(function(t){return '<li>'+L(t)+'</li>'}).join('')+'</ul></div>';
   }).join('');
   document.getElementById('toTop').setAttribute('aria-label',U.back_top);
 

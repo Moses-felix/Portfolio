@@ -1,7 +1,7 @@
 /* Envoi réel du formulaire (Web3Forms) + compteur de visiteurs (GoatCounter) */
 (function () {
   var cfg = window.SITE_CONFIG || {};
-  var code = cfg.goatCounterCode;
+  var code = cfg.goatcounterCode;
   var base = code ? 'https://' + code + '.goatcounter.com' : '';
   var canTrack = !!code && location.protocol !== 'file:';
   var goatCounterReady = false;
