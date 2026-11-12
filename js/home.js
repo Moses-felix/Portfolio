@@ -19,7 +19,7 @@
       homeLabel: 'Accueil, Moise Hounmenou', navLabel: 'Navigation principale', quickLinks: 'CV et contact rapide',
       technologiesLabel: 'Technologies utilisées', topicsLabel: 'Thématiques',
       navProjects: 'Projets', navCertifications: 'Certifications', navSkills: 'Compétences', navContact: 'Contact', viewPortfolio: 'Voir tout mon parcours',
-      downloadCv: 'Télécharger le CV', viewCv: 'Regarder le CV',
+      downloadCv: 'Télécharger le CV', viewCv: 'Voir le CV',
       eyebrow: 'Collecter · Fiabiliser · Valoriser',
       availability: 'Data Analyst · Disponible pour de nouveaux défis',
       heroTitle: 'Je transforme la donnée en décisions fiables.',

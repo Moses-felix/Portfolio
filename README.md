@@ -32,7 +32,7 @@ Le lecteur PDF masque sa barre d'outils, mais un PDF servi dans un navigateur ne
 peut pas être rendu techniquement impossible à enregistrer.
 La vitrine propose aussi le changement de langue FR/EN, le thème clair/sombre et
 un fond animé à points ; la langue et le thème sont partagés avec le portfolio
-complet. Le CV à afficher et télécharger est `documents/CV_HOUNMENOU_DataManager.pdf`.
+complet. Le CV à afficher et télécharger est `documents/CV_HOUNMENOU_DataAnalyst.pdf`.
 La vitrine présente onze projets : six avec un aperçu GIF et leurs documentations
 PDF, et trois projets vidéo lus directement sur le site. Les résumés et les liens vers les GIF/PDF
 sont définis dans `index.html` ; les textes français et anglais sont dans

@@ -7,7 +7,7 @@ var PHOTOS={
   ia:"https://drive.google.com/thumbnail?id=1bCe-gH0KaV2cIjXL5ffY8WVfFpH6x6Ip&sz=w2000"
 };
 var LINKS={
-  cv:"documents/CV_HOUNMENOU_DataManager.pdf",
+  cv:"documents/CV_HOUNMENOU_DataAnalyst.pdf",
   linkedin:"https://www.linkedin.com/in/moisehounmenou/",
   certsFallback:"https://www.linkedin.com/in/moisehounmenou/details/certifications/",
   projectsFallback:"https://www.linkedin.com/in/moisehounmenou/details/projects/",
@@ -42,7 +42,7 @@ loading:"Chargement des données",nav_profil:"Profil",nav_comp:"Compétences",na
 eyebrow:"Collecter · Fiabiliser · Valoriser",badge:"Data Analyst · Disponible pour de nouveaux défis",role:"Ingénieur Data Analyst &amp; Data Manager",subtitle:"// ETL · SQL · BigQuery · Power BI · Qualité &amp; gouvernance des données",
 pitch:"Je transforme des données dispersées en <strong>indicateurs fiables qui guident la décision</strong>. De la collecte à la restitution, je conçois des pipelines ETL, migre et optimise des entrepôts de données, mets en place des contrôles qualité et construis des tableaux de bord Power BI pour les équipes métiers.",
 f1b:"3+ ans",f1:"d'expérience en data &amp;",f1c:"3 ans",f1d:"En dév",f2:"grands comptes : retail, assurance, public",f3:"certifié Microsoft Power BI",f4:"Mobilité toute la France",f4Permit:"Permis B",
-cta_contact:"Me contacter",cta_cv:"Télécharger mon CV",cta_view_cv:"Aperçu du CV",cv_view_title:"Mon CV",close_cv:"Fermer",expand_cv:"Agrandir",reduce_cv:"Réduire",expand_cv_label:"Agrandir le document",reduce_cv_label:"Réduire le document",zoom_out:"Réduire le zoom",zoom_in:"Agrandir le zoom",recenter:"Recentrer",cert_zoom_controls:"Zoom de la certification",cv_view_note:"La barre d’outils PDF du navigateur permet de zoomer et de naviguer dans le document. Un navigateur ne peut toutefois pas empêcher totalement l’enregistrement d’un document consulté.",photo_note:"Remplacez par votre photo",chip1:"temps d'exécution SQL",chip2:"chargement Power BI",chip3:"anomalies de données",
+cta_contact:"Me contacter",cta_cv:"Télécharger mon CV",cta_view_cv:"Voir le CV",cv_view_title:"Mon CV",close_cv:"Fermer",expand_cv:"Agrandir",reduce_cv:"Réduire",expand_cv_label:"Agrandir le document",reduce_cv_label:"Réduire le document",zoom_out:"Réduire le zoom",zoom_in:"Agrandir le zoom",recenter:"Recentrer",cert_zoom_controls:"Zoom de la certification",cv_view_note:"La barre d’outils PDF du navigateur permet de zoomer et de naviguer dans le document. Un navigateur ne peut toutefois pas empêcher totalement l’enregistrement d’un document consulté.",photo_note:"Remplacez par votre photo",chip1:"temps d'exécution SQL",chip2:"chargement Power BI",chip3:"anomalies de données",
 prof_h2:"Un profil orienté résultats, pas seulement outils",prof_p:"Développeur de formation devenu ingénieur Data Analyst : je sais construire la donnée autant que la faire parler.",illu_note:"Illustration",
 pc1_h:"Profil",pc1:"Ingénieur Data Analyst passionné par l'analyse, le traitement des données et la transformation digitale, je maîtrise Python, R, SQL et Power BI. Spécialiser en Big Data et IA, puis en Data, Finance et Trading. Ce double parcours me permet de comprendre aussi bien l'architecture technique que les enjeux métiers.",
 pc2_h:"Ce que j'apporte",pc2:"Je m'investis à 100 % dans la performance des entreprises : je déploie des stratégies data, j'anticipe les besoins des clients et je crée de la valeur grâce à l'analyse des données et aux tableaux de bord. Concrètement, je peux vous aider à :",
@@ -360,7 +360,7 @@ function bindDynamic(){
   });
   // Lien CV
   document.querySelectorAll('.cv-download-link').forEach(function(a){
-    if(LINKS.cv){a.href=LINKS.cv;a.setAttribute('download','CV_HOUNMENOU_DataManager.pdf')}
+    if(LINKS.cv){a.href=LINKS.cv;a.setAttribute('download','CV_HOUNMENOU_DataAnalyst.pdf')}
     else a.onclick=function(e){e.preventDefault();location.hash='contact'};
   });
   document.querySelectorAll('.cv-view-link').forEach(function(a){
