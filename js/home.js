@@ -14,7 +14,7 @@
       stat1b: '3+ ans', stat1: 'd’expérience en data', stat2b: '3 ans', stat2: 'en développement d’applications', stat3: 'Données traitées', stat4: 'Verbatims analysés',
       photoAlt: 'Photo de Moise Hounmenou', skipLink: 'Aller au contenu',
       readPdfShort: 'Modop FR', readEnglishShort: 'Modop EN',
-      filterLabel: 'Filtrer les réalisations', filterAll: 'Tous', filterFinance: 'Finance', filterCrypto: 'Crypto', filterRetail: 'Retail', filterApps: 'Applications',
+      filterLabel: 'Filtrer les réalisations', filterAll: 'Tous', filterFinance: 'Finance', filterCrypto: 'Crypto', filterRetail: 'Retail', filterApps: 'Applications', filterSite: 'Site',
       loading: 'Chargement des données', backTop: 'Retour en haut', themeToggle: 'Thème clair ou sombre',
       homeLabel: 'Accueil, Moise Hounmenou', navLabel: 'Navigation principale', quickLinks: 'CV et contact rapide',
       technologiesLabel: 'Technologies utilisées', topicsLabel: 'Thématiques',
@@ -25,7 +25,10 @@
       heroTitle: 'Je transforme la donnée en décisions fiables.',
       intro: 'Quelques réalisations pour découvrir ma façon de transformer les données en outils fiables et en décisions concrètes.',
       projectSelection: 'Sélection de projets', myProjects: 'Mes réalisations',
-      projectsHeadingNote: 'Testez les applications disponibles et visionnez leurs présentations vidéo.',
+      projectsHeadingNote: 'Chaque projet marqué « En direct » s’ouvre en un clic, sans compte ni installation.',
+      liveBadge: 'En direct · 1 clic',
+      clairdataVisual: 'Page d’accueil de ClairData IA : import de données et analyse assistée par IA', clairdataLabel: 'Application SaaS · Analyse de données par IA', clairdataTitle: 'ClairData IA',
+      clairdataDescription: 'Importez un fichier Excel ou CSV : l’IA l’analyse, note sa qualité sur 100 et répond à vos questions en français, sans écrire de code.', clairdataTag: 'SaaS',
       cryptoLabel: 'Projet data · Analyse & visualisation',
       cryptoTitle: 'Crypto Market Dashboard',
       cryptoDescription: 'Suivi du marché crypto : cours, capitalisations et volumes des principaux actifs, pour comparer les tendances.',
@@ -65,7 +68,7 @@
       retailTag: 'Retail', businessIntelligenceTag: 'Business Intelligence',
       commercialAnalysisTag: 'Analyse commerciale', salesTag: 'Ventes',
       readPdf: 'Lire la documentation PDF', readEnglishVersion: 'Lire la version anglaise',
-      viewProject: 'Testez en ligne', viewDashboard: 'Voir le dashboard',
+      viewProject: 'Tester l’app ↗', viewDashboard: 'Explorer ↗',
       projectOffline: 'Projet temporairement indisponible',
       documentationFrPlaceholder: 'Modop FR (à ajouter)', documentationEnPlaceholder: 'Modop EN (à ajouter)',
       playProjectVideo: 'Lire la vidéo de présentation du projet',
@@ -123,7 +126,7 @@
       stat1b: '3+ years', stat1: 'of experience in data', stat2b: '3 years', stat2: 'in application development', stat3: 'Data processed', stat4: 'analyzed verbatims',
       photoAlt: 'Photo of Moise Hounmenou', skipLink: 'Skip to content',
       readPdfShort: 'Modop FR', readEnglishShort: 'Modop EN',
-      filterLabel: 'Filter projects', filterAll: 'All', filterFinance: 'Finance', filterCrypto: 'Crypto', filterRetail: 'Retail', filterApps: 'Apps',
+      filterLabel: 'Filter projects', filterAll: 'All', filterFinance: 'Finance', filterCrypto: 'Crypto', filterRetail: 'Retail', filterApps: 'Apps', filterSite: 'Website',
       loading: 'Loading data', backTop: 'Back to top', themeToggle: 'Toggle light or dark theme',
       homeLabel: 'Home, Moise Hounmenou', navLabel: 'Main navigation', quickLinks: 'CV and quick contact',
       technologiesLabel: 'Technologies used', topicsLabel: 'Topics',
@@ -134,7 +137,10 @@
       heroTitle: 'I turn data into reliable decisions.',
       intro: 'A selection of projects showing how I turn data into reliable tools and actionable decisions.',
       projectSelection: 'Selected projects', myProjects: 'My projects',
-      projectsHeadingNote: 'Try the available applications and watch their presentation videos.',
+      projectsHeadingNote: 'Every project marked “Live” opens in one click, no account or install needed.',
+      liveBadge: 'Live · 1 click',
+      clairdataVisual: 'ClairData IA home page: data import and AI-assisted analysis', clairdataLabel: 'SaaS application · AI data analysis', clairdataTitle: 'ClairData IA',
+      clairdataDescription: 'Upload an Excel or CSV file: the AI analyses it, scores its quality out of 100 and answers your questions in plain language, no code needed.', clairdataTag: 'SaaS',
       cryptoLabel: 'Data project · Analytics & visualisation',
       cryptoTitle: 'Crypto Market Dashboard',
       cryptoDescription: 'Crypto market tracking : prices, market caps and volumes of the main assets, to compare trends.',
@@ -174,7 +180,7 @@
       retailTag: 'Retail', businessIntelligenceTag: 'Business Intelligence',
       commercialAnalysisTag: 'Sales analysis', salesTag: 'Sales',
       readPdf: 'Read the PDF documentation', readEnglishVersion: 'Read the English version',
-      viewProject: 'Try online', viewDashboard: 'View dashboard',
+      viewProject: 'Try the app ↗', viewDashboard: 'Explore ↗',
       projectOffline: 'Project temporarily unavailable',
       documentationFrPlaceholder: 'Modop FR (to add)', documentationEnPlaceholder: 'Modop EN (to add)',
       playProjectVideo: 'Play the project presentation video',
@@ -935,6 +941,13 @@
     var testLink = card.querySelector('.project-link[href]');
     if (!testLink) return;
     card.classList.add('is-testable');
+    var visual = card.querySelector('.project-visual');
+    if (visual && !visual.querySelector('.live-badge')) {
+      var badge = document.createElement('span');
+      badge.className = 'live-badge';
+      badge.innerHTML = '<span class="live-dot" aria-hidden="true"></span><span data-i18n="liveBadge">' + TEXT[lang].liveBadge + '</span>';
+      visual.appendChild(badge);
+    }
     card.addEventListener('click', function (event) {
       if (event.target.closest('a, button, input, select, textarea, summary')) return;
       testLink.click();

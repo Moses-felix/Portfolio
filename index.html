@@ -97,14 +97,15 @@
           <h2 id="projects-title" data-i18n="myProjects">Mes réalisations</h2>
         </div>
         <div class="projects-heading-meta">
-          <p class="projects-heading-note" role="note"><span class="projects-note-icon" aria-hidden="true">!</span><span data-i18n="projectsHeadingNote">Testez les applications disponibles et visionnez leurs présentations vidéo.</span></p>
-          <span class="section-count" id="projectCount">11</span>
+          <p class="projects-heading-note" role="note"><span class="projects-note-icon" aria-hidden="true">!</span><span data-i18n="projectsHeadingNote">Chaque projet marqué « En direct » s’ouvre en un clic, sans compte ni installation.</span></p>
+          <span class="section-count" id="projectCount">12</span>
         </div>
       </div>
       <div class="project-filters" role="group" aria-label="Filtrer les réalisations" data-i18n-aria="filterLabel">
         <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true" data-i18n="filterAll">Tous</button>
         <button class="filter-btn" type="button" data-filter="retail" aria-pressed="false" data-i18n="filterRetail">Retail</button>
         <button class="filter-btn" type="button" data-filter="apps" aria-pressed="false" data-i18n="filterApps">Applications</button>
+        <button class="filter-btn" type="button" data-filter="site" aria-pressed="false" data-i18n="filterSite">Site</button>
         <button class="filter-btn" type="button" data-filter="finance" aria-pressed="false" data-i18n="filterFinance">Finance</button>
         <button class="filter-btn" type="button" data-filter="crypto" aria-pressed="false" data-i18n="filterCrypto">Crypto</button>
       </div>
@@ -122,7 +123,7 @@
             <p class="project-description" data-i18n="superstoreDescription">Pilotage commercial avec ventes, marges et tendances par région, catégorie et client, et des KPI clairs pour décider vite.</p>
             <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li data-i18n="retailTag">Retail</li><li data-i18n="businessIntelligenceTag">Business Intelligence</li></ul>
             <div class="project-actions">
-              <a class="button button-primary project-link" data-project="superstore" href="https://app.powerbi.com/view?r=eyJrIjoiM2M1ZDg5YmItNDQwMC00MWZlLTlkNGMtODBkZjA2MTI1NWJmIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Voir le dashboard</span></a>
+              <a class="button button-primary project-link" data-project="superstore" href="https://app.powerbi.com/view?r=eyJrIjoiM2M1ZDg5YmItNDQwMC00MWZlLTlkNGMtODBkZjA2MTI1NWJmIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Explorer ↗</span></a>
               <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1LHRYBp94tVhcvvUvdY4vCiAQpKVD4JyP/preview" data-title="Documentation — Superstore Sales Dashboard" data-title-en="Documentation — Superstore Sales Dashboard"><span data-i18n="readPdfShort">Modop FR</span></button>
               <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1jLoIKhgKdbRhUL5yGdy9sBIs_zBYCtEr/preview" data-title="Documentation en anglais — Superstore Sales Dashboard" data-title-en="English documentation — Superstore Sales Dashboard"><span data-i18n="readEnglishShort">Modop EN</span></button>
             </div>
@@ -141,9 +142,84 @@
             <p class="project-description" data-i18n="electronicsDescription">Analyse des ventes d’équipements électroniques pour suivre le chiffre d’affaires et la performance commerciale.</p>
             <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li data-i18n="retailTag">Retail</li><li data-i18n="commercialAnalysisTag">Analyse commerciale</li><li data-i18n="salesTag">Ventes</li></ul>
             <div class="project-actions">
-              <a class="button button-primary project-link" data-project="electronics" href="https://app.powerbi.com/view?r=eyJrIjoiZjAxNmY2NDQtMDFmOS00ZjQ1LWJlZjEtYWU2YTA2YWQ0MmRjIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Voir le dashboard</span></a>
+              <a class="button button-primary project-link" data-project="electronics" href="https://app.powerbi.com/view?r=eyJrIjoiZjAxNmY2NDQtMDFmOS00ZjQ1LWJlZjEtYWU2YTA2YWQ0MmRjIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Explorer ↗</span></a>
               <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/12fWbb0ObjIy57vDtaaidnVjySppKSbWY/preview" data-title="Documentation — Electronics" data-title-en="Documentation — Electronics"><span data-i18n="readPdfShort">Modop FR</span></button>
               <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1D4cua8gPNVy_SMHY9nY0rr61OzN3pAbk/preview" data-title="Documentation en anglais — Electronics" data-title-en="English documentation — Electronics"><span data-i18n="readEnglishShort">Modop EN</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="apps">
+          <div class="project-visual project-media">
+            <button class="project-video" type="button" data-video="Video/AI_Data_Analyst_voix_off.mp4" data-video-id="file-interpreter" data-title="Présentation vidéo — Agent interpréteur de fichiers" data-title-en="Video presentation — File Interpreter Agent" aria-label="Lire la vidéo de présentation de l’agent interpréteur de fichiers" data-i18n-aria="playProjectVideo">
+              <video class="project-video-preview" data-preview-src="Video/AI_Data_Analyst_voix_off.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
+              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            </button>
+            <span class="visual-caption">IA · ANALYSE DE FICHIERS</span>
+          </div>
+          <div class="project-copy">
+            <p class="project-label" data-i18n="fileInterpreterLabel">Application · Analyse et synthèse de fichiers</p>
+            <h3 data-i18n="fileInterpreterTitle">Agent interpréteur de fichiers</h3>
+            <p class="project-description" data-i18n="fileInterpreterDescription">Cet agent IA analyse les fichiers transmis pour en extraire les informations utiles et rendre leurs résultats plus faciles à comprendre et à exploiter.</p>
+            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li data-i18n="aiTag">IA</li><li data-i18n="dataTag">Data</li><li data-i18n="pythonTag">Python</li><li data-i18n="fileAnalysisTag">Analyse de fichiers</li></ul>
+            <div class="project-actions">
+              <a class="button button-primary project-link" data-project="file-interpreter" href="https://agent-interpreteur-resultat-fichier.streamlit.app/" target="_blank" rel="noopener"><span data-i18n="viewProject">Tester l’app ↗</span></a>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1dHiFcADaaeFPy1AsK6iK1fL-ph806Y2G/preview" data-title="Documentation — Agent interpréteur de fichiers" data-title-en="Documentation — File Interpreter Agent"><span data-i18n="readPdfShort">Modop FR</span></button>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/11bOdjZtt2QAGb-0zRK8d1T-JtTMkXRHy/preview" data-title="Documentation en anglais — Agent interpréteur de fichiers" data-title-en="English documentation — File Interpreter Agent"><span data-i18n="readEnglishShort">Modop EN</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="site">
+          <div class="project-visual project-media">
+            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — ClairData IA" data-title-en="Preview — ClairData IA">
+              <img src="Video/ClairData_IA.jpg" alt="Page d’accueil de ClairData IA : import de données et analyse assistée par IA" data-i18n-alt="clairdataVisual" loading="lazy" decoding="async">
+            </button>
+            <span class="visual-caption">CLAIRDATA IA · SAAS</span>
+          </div>
+          <div class="project-copy">
+            <p class="project-label" data-i18n="clairdataLabel">Application SaaS · Analyse de données par IA</p>
+            <h3 data-i18n="clairdataTitle">ClairData IA</h3>
+            <p class="project-description" data-i18n="clairdataDescription">Importez un fichier Excel ou CSV : l’IA l’analyse, note sa qualité sur 100 et répond à vos questions en français, sans écrire de code.</p>
+            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li data-i18n="clairdataTag">SaaS</li><li data-i18n="aiTag">IA</li><li data-i18n="pythonTag">Python</li><li data-i18n="dataTag">Data</li></ul>
+            <div class="project-actions">
+              <a class="button button-primary project-link" data-project="clairdataia" href="https://clairdataia.fr" target="_blank" rel="noopener"><span data-i18n="viewProject">Tester l’app ↗</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="finance">
+          <div class="project-visual project-media">
+            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Analyse boursière" data-title-en="Preview — Stock Market Analysis">
+              <img src="Video/Analyse_Boursiere_effet.gif" alt="Aperçu animé — Analyse boursière" data-i18n-alt="stockAnalysisVisual" loading="lazy" decoding="async">
+            </button>
+            <span class="visual-caption">STOCK MARKET ANALYSIS</span>
+          </div>
+          <div class="project-copy">
+            <p class="project-label" data-i18n="stockAnalysisLabel">Finance · Analyse boursière</p>
+            <h3 data-i18n="stockAnalysisTitle">Analyse boursière</h3>
+            <p class="project-description" data-i18n="stockAnalysisDescription">Une analyse des marchés financiers qui met en perspective les indicateurs boursiers et leurs évolutions afin de mieux repérer les tendances.</p>
+            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li data-i18n="financialAnalysisTag">Analyse financière</li><li data-i18n="marketAnalysisTag">Marchés financiers</li></ul>
+            <div class="project-actions">
+              <a class="button button-primary project-link" data-project="stock-analysis" href="https://app.powerbi.com/view?r=eyJrIjoiZDVmODRkNDctYmY2ZS00NjZhLWExNGMtOWMzY2Q0YTk0ZGE5IiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Explorer ↗</span></a>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1gwKzDVo55R82Yqz_lcr3azZsa535AUKF/preview" data-title="Documentation — Analyse boursière" data-title-en="Documentation — Stock Market Analysis"><span data-i18n="readPdfShort">Modop FR</span></button>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1YW32-E1uFcLA8ovrdOmWm2T_e_TY4cY4/preview" data-title="Documentation en anglais — Analyse boursière" data-title-en="English documentation — Stock Market Analysis"><span data-i18n="readEnglishShort">Modop EN</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="crypto">
+          <div class="project-visual project-media">
+            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Crypto Market Dashboard" data-title-en="Preview — Crypto Market Dashboard">
+              <img src="Video/Crypto_Market_Dashboard.gif" alt="Aperçu animé — Crypto Market Dashboard" data-i18n-alt="cryptoVisual" loading="lazy" decoding="async">
+            </button>
+            <span class="visual-caption">CRYPTO MARKET</span>
+          </div>
+          <div class="project-copy">
+            <p class="project-label" data-i18n="cryptoLabel">Projet data · Analyse &amp; visualisation</p>
+            <h3 data-i18n="cryptoTitle">Crypto Market Dashboard</h3>
+            <p class="project-description" data-i18n="cryptoDescription">Suivi du marché crypto : cours, capitalisations et volumes des principaux actifs, pour comparer les tendances.</p>
+            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li data-i18n="cryptoTagAnalysis">Analyse de données</li><li data-i18n="cryptoTagMarket">Marché crypto</li></ul>
+            <div class="project-actions">
+              <a class="button button-primary project-link" data-project="crypto-market" href="https://app.powerbi.com/view?r=eyJrIjoiMzk4YWNiYmMtZjE5NS00NDAyLTliMjAtNDkwYjRlZmNiMGExIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Explorer ↗</span></a>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1FCPt8CflxMTWln3AIwjHwPy1qtYpyQh9/preview" data-title="Documentation — Crypto Market Dashboard" data-title-en="Documentation — Crypto Market Dashboard"><span data-i18n="readPdfShort">Modop FR</span></button>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/12OybmcBVV4RPu1uZQ3cwXlhdlCGCBGL-/preview" data-title="Documentation en anglais — Crypto Market Dashboard" data-title-en="English documentation — Crypto Market Dashboard"><span data-i18n="readEnglishShort">Modop EN</span></button>
             </div>
           </div>
         </article>
@@ -161,7 +237,7 @@
             <p class="project-description" data-i18n="postulaDescription">Postula accompagne la recherche d’emploi en aidant à organiser ses candidatures et à suivre ses démarches au même endroit.</p>
             <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li data-i18n="postulaTag1">Application</li><li data-i18n="aiTag">IA</li><li data-i18n="pythonTag">Python</li><li data-i18n="dataTag">Data</li></ul>
             <div class="project-actions">
-              <a class="button button-primary project-link" data-project="postula" href="https://postula.streamlit.app/" target="_blank" rel="noopener"><span data-i18n="viewProject">Testez en ligne</span></a>
+              <a class="button button-primary project-link" data-project="postula" href="https://postula.streamlit.app/" target="_blank" rel="noopener"><span data-i18n="viewProject">Tester l’app ↗</span></a>
               <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/16yP9r-Zgd-79KfpxraExS8O5YuQ9NIop/preview" data-title="Documentation — Postula" data-title-en="Documentation — Postula"><span data-i18n="readPdfShort">Modop FR</span></button>
               <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/182m0UicEpI_qhLWHOzccg9_hGJDfsW9g/preview" data-title="Documentation en anglais — Postula" data-title-en="English documentation — Postula"><span data-i18n="readEnglishShort">Modop EN</span></button>
               <a class="button button-outline github-link" href="#" target="_blank" rel="noopener"><span data-i18n="viewCode">Code sur GitHub</span></a>
@@ -182,7 +258,7 @@
             <p class="project-description" data-i18n="cleanerDatasetDescription">Cleaner Dataset prépare les jeux de données pour l’analyse en facilitant leur nettoyage, leur structuration et la vérification de leur qualité.</p>
             <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li data-i18n="aiTag">IA</li><li data-i18n="dataTag">Data</li><li data-i18n="pythonTag">Python</li><li data-i18n="dataCleaningTag">Nettoyage des données</li></ul>
             <div class="project-actions">
-              <a class="button button-primary project-link" data-project="cleaner-dataset" href="https://cleaner-dataset.streamlit.app/" target="_blank" rel="noopener"><span data-i18n="viewProject">Testez en ligne</span></a>
+              <a class="button button-primary project-link" data-project="cleaner-dataset" href="https://cleaner-dataset.streamlit.app/" target="_blank" rel="noopener"><span data-i18n="viewProject">Tester l’app ↗</span></a>
               <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1KpvA0GJCwx-2ccYJvKNHCCNq0cQhArbx/preview" data-title="Documentation — Cleaner Dataset" data-title-en="Documentation — Cleaner Dataset"><span data-i18n="readPdfShort">Modop FR</span></button>
               <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1WVbxsUIY_gU5aV0CfDiro5u3hgnYgWvx/preview" data-title="Documentation en anglais — Cleaner Dataset" data-title-en="English documentation — Cleaner Dataset"><span data-i18n="readEnglishShort">Modop EN</span></button>
             </div>
@@ -190,62 +266,58 @@
         </article>
         <article class="project-card" data-category="finance">
           <div class="project-visual project-media">
-            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Analyse boursière" data-title-en="Preview — Stock Market Analysis">
-              <img src="Video/Analyse_Boursiere_effet.gif" alt="Aperçu animé — Analyse boursière" data-i18n-alt="stockAnalysisVisual" loading="lazy" decoding="async">
+            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Actions IA NASDAQ" data-title-en="Preview — NASDAQ AI Stocks">
+              <img src="Video/Actions_IA_NASDAQ_Dashboard.gif" alt="Aperçu animé — Actions IA NASDAQ" data-i18n-alt="nasdaqVisual" loading="lazy" decoding="async">
             </button>
-            <span class="visual-caption">STOCK MARKET ANALYSIS</span>
+            <span class="visual-caption">NASDAQ · AI STOCKS</span>
           </div>
           <div class="project-copy">
-            <p class="project-label" data-i18n="stockAnalysisLabel">Finance · Analyse boursière</p>
-            <h3 data-i18n="stockAnalysisTitle">Analyse boursière</h3>
-            <p class="project-description" data-i18n="stockAnalysisDescription">Une analyse des marchés financiers qui met en perspective les indicateurs boursiers et leurs évolutions afin de mieux repérer les tendances.</p>
-            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li data-i18n="financialAnalysisTag">Analyse financière</li><li data-i18n="marketAnalysisTag">Marchés financiers</li></ul>
+            <p class="project-label" data-i18n="nasdaqLabel">Finance · IA &amp; analyse de marché</p>
+            <h3 data-i18n="nasdaqTitle">Actions IA du NASDAQ</h3>
+            <p class="project-description" data-i18n="nasdaqDescription">Analyse de 25 valeurs IA du NASDAQ, qui croise indicateurs techniques, fondamentaux et comparaisons sectorielles pour repérer vite les opportunités.</p>
+            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li>NASDAQ</li><li data-i18n="financialAnalysisTag">Analyse financière</li></ul>
             <div class="project-actions">
-              <a class="button button-primary project-link" data-project="stock-analysis" href="https://app.powerbi.com/view?r=eyJrIjoiZDVmODRkNDctYmY2ZS00NjZhLWExNGMtOWMzY2Q0YTk0ZGE5IiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Voir le dashboard</span></a>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1gwKzDVo55R82Yqz_lcr3azZsa535AUKF/preview" data-title="Documentation — Analyse boursière" data-title-en="Documentation — Stock Market Analysis"><span data-i18n="readPdfShort">Modop FR</span></button>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1YW32-E1uFcLA8ovrdOmWm2T_e_TY4cY4/preview" data-title="Documentation en anglais — Analyse boursière" data-title-en="English documentation — Stock Market Analysis"><span data-i18n="readEnglishShort">Modop EN</span></button>
+              <a class="button button-primary project-link" data-project="nasdaq-ai" href="https://app.powerbi.com/view?r=eyJrIjoiZmY1NTdkZmUtNzhkZC00NDA0LTlmZmQtMzg3ZTM4NzhlNzIyIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Explorer ↗</span></a>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1sr5UzNa6sIZNnyUDf7bqZILuWZOWprhN/preview" data-title="Documentation — Actions IA NASDAQ" data-title-en="Documentation — NASDAQ AI Stocks"><span data-i18n="readPdfShort">Modop FR</span></button>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1ZaezeX0ZdV0X-bZ8EvCEkDGUsVWAniL8/preview" data-title="Documentation en anglais — Actions IA NASDAQ" data-title-en="English documentation — NASDAQ AI Stocks"><span data-i18n="readEnglishShort">Modop EN</span></button>
             </div>
           </div>
         </article>
-        
-        
-        <article class="project-card" data-category="crypto">
+        <article class="project-card" data-category="finance">
           <div class="project-visual project-media">
-            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Crypto Market Dashboard" data-title-en="Preview — Crypto Market Dashboard">
-              <img src="Video/Crypto_Market_Dashboard.gif" alt="Aperçu animé — Crypto Market Dashboard" data-i18n-alt="cryptoVisual" loading="lazy" decoding="async">
+            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Infos Marchés Mondiaux" data-title-en="Preview — Global Market News">
+              <img src="Video/Actualites%20des%20marches%20mondiaux.gif" alt="Aperçu animé — Infos Marchés Mondiaux" data-i18n-alt="marketsVisual" loading="lazy" decoding="async">
             </button>
-            <span class="visual-caption">CRYPTO MARKET</span>
+            <span class="visual-caption">GLOBAL MARKET NEWS</span>
           </div>
           <div class="project-copy">
-            <p class="project-label" data-i18n="cryptoLabel">Projet data · Analyse &amp; visualisation</p>
-            <h3 data-i18n="cryptoTitle">Crypto Market Dashboard</h3>
-            <p class="project-description" data-i18n="cryptoDescription">Suivi du marché crypto : cours, capitalisations et volumes des principaux actifs, pour comparer les tendances.</p>
-            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li data-i18n="cryptoTagAnalysis">Analyse de données</li><li data-i18n="cryptoTagMarket">Marché crypto</li></ul>
+            <p class="project-label" data-i18n="marketsLabel">Finance · Veille des marchés</p>
+            <h3 data-i18n="marketsTitle">Infos Marchés Mondiaux</h3>
+            <p class="project-description" data-i18n="marketsDescription">80 articles financiers classés en 8 catégories et 4 rubriques, pour une veille centralisée qui va à l’essentiel.</p>
+            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li data-i18n="marketNewsTag">Actualité financière</li><li data-i18n="marketAnalysisTag">Marchés mondiaux</li></ul>
             <div class="project-actions">
-              <a class="button button-primary project-link" data-project="crypto-market" href="https://app.powerbi.com/view?r=eyJrIjoiMzk4YWNiYmMtZjE5NS00NDAyLTliMjAtNDkwYjRlZmNiMGExIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Voir le dashboard</span></a>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1FCPt8CflxMTWln3AIwjHwPy1qtYpyQh9/preview" data-title="Documentation — Crypto Market Dashboard" data-title-en="Documentation — Crypto Market Dashboard"><span data-i18n="readPdfShort">Modop FR</span></button>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/12OybmcBVV4RPu1uZQ3cwXlhdlCGCBGL-/preview" data-title="Documentation en anglais — Crypto Market Dashboard" data-title-en="English documentation — Crypto Market Dashboard"><span data-i18n="readEnglishShort">Modop EN</span></button>
+              <a class="button button-primary project-link" data-project="world-markets" href="https://app.powerbi.com/view?r=eyJrIjoiYzY4OTJiMzUtZjA0MC00ZmQxLWE1MmEtMzA4MjA4MzY4M2U5IiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Explorer ↗</span></a>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1rVNTSHK0zFBOrpowoH1ZJIqTj-AFBBmy/preview" data-title="Documentation — Infos Marchés Mondiaux" data-title-en="Documentation — Global Market News"><span data-i18n="readPdfShort">Modop FR</span></button>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1bSDYAwGoV2TuCCHAkzc0YybBtsgvU4JW/preview" data-title="Documentation en anglais — Infos Marchés Mondiaux" data-title-en="English documentation — Global Market News"><span data-i18n="readEnglishShort">Modop EN</span></button>
             </div>
           </div>
         </article>
-        
-        <article class="project-card" data-category="apps">
+        <article class="project-card" data-category="finance">
           <div class="project-visual project-media">
-            <button class="project-video" type="button" data-video="Video/AI_Data_Analyst_voix_off.mp4" data-video-id="file-interpreter" data-title="Présentation vidéo — Agent interpréteur de fichiers" data-title-en="Video presentation — File Interpreter Agent" aria-label="Lire la vidéo de présentation de l’agent interpréteur de fichiers" data-i18n-aria="playProjectVideo">
-              <video class="project-video-preview" data-preview-src="Video/AI_Data_Analyst_voix_off.mp4" muted loop playsinline preload="none" aria-hidden="true"></video>
-              <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Listes de suivi boursier" data-title-en="Preview — Stock Market Watchlists">
+              <img src="Video/Listes_de_suivi_boursier_effet.gif" alt="Aperçu animé — Listes de suivi boursier" data-i18n-alt="watchlistsVisual" loading="lazy" decoding="async">
             </button>
-            <span class="visual-caption">IA · ANALYSE DE FICHIERS</span>
+            <span class="visual-caption">STOCK MARKET WATCHLISTS</span>
           </div>
           <div class="project-copy">
-            <p class="project-label" data-i18n="fileInterpreterLabel">Application · Analyse et synthèse de fichiers</p>
-            <h3 data-i18n="fileInterpreterTitle">Agent interpréteur de fichiers</h3>
-            <p class="project-description" data-i18n="fileInterpreterDescription">Cet agent IA analyse les fichiers transmis pour en extraire les informations utiles et rendre leurs résultats plus faciles à comprendre et à exploiter.</p>
-            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li data-i18n="aiTag">IA</li><li data-i18n="dataTag">Data</li><li data-i18n="pythonTag">Python</li><li data-i18n="fileAnalysisTag">Analyse de fichiers</li></ul>
+            <p class="project-label" data-i18n="watchlistsLabel">Finance · Analyse boursière</p>
+            <h3 data-i18n="watchlistsTitle">Listes de suivi boursier</h3>
+            <p class="project-description" data-i18n="watchlistsDescription">24 listes de suivi et plus de 25 listes populaires pour comparer cours, variations, volumes et capitalisations d’un coup d’œil.</p>
+            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li data-i18n="watchlistsTag">Listes de suivi</li><li data-i18n="marketAnalysisTag">Marchés financiers</li></ul>
             <div class="project-actions">
-              <a class="button button-primary project-link" data-project="file-interpreter" href="https://agent-interpreteur-resultat-fichier.streamlit.app/" target="_blank" rel="noopener"><span data-i18n="viewProject">Testez en ligne</span></a>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1dHiFcADaaeFPy1AsK6iK1fL-ph806Y2G/preview" data-title="Documentation — Agent interpréteur de fichiers" data-title-en="Documentation — File Interpreter Agent"><span data-i18n="readPdfShort">Modop FR</span></button>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/11bOdjZtt2QAGb-0zRK8d1T-JtTMkXRHy/preview" data-title="Documentation en anglais — Agent interpréteur de fichiers" data-title-en="English documentation — File Interpreter Agent"><span data-i18n="readEnglishShort">Modop EN</span></button>
+              <a class="button button-primary project-link" data-project="watchlists" href="https://app.powerbi.com/view?r=eyJrIjoiNGFkYjU0ZjItM2VjZC00YWE3LTkzOWMtNWExOGMwN2RjMGYzIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Explorer ↗</span></a>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1ma_DmhqZYU8yhVb70uoFCjZvntLhA0OR/preview" data-title="Documentation — Listes de suivi boursier" data-title-en="Documentation — Stock Market Watchlists"><span data-i18n="readPdfShort">Modop FR</span></button>
+              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1H6of542k7WhvbQrWYpEEUC6IxFdcVFZ3/preview" data-title="Documentation en anglais — Listes de suivi boursier" data-title-en="English documentation — Stock Market Watchlists"><span data-i18n="readEnglishShort">Modop EN</span></button>
             </div>
           </div>
         </article>
@@ -269,64 +341,6 @@
             </div>
           </div>
         </article>
-        <article class="project-card" data-category="finance">
-          <div class="project-visual project-media">
-            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Actions IA NASDAQ" data-title-en="Preview — NASDAQ AI Stocks">
-              <img src="Video/Actions_IA_NASDAQ_Dashboard.gif" alt="Aperçu animé — Actions IA NASDAQ" data-i18n-alt="nasdaqVisual" loading="lazy" decoding="async">
-            </button>
-            <span class="visual-caption">NASDAQ · AI STOCKS</span>
-          </div>
-          <div class="project-copy">
-            <p class="project-label" data-i18n="nasdaqLabel">Finance · IA &amp; analyse de marché</p>
-            <h3 data-i18n="nasdaqTitle">Actions IA du NASDAQ</h3>
-            <p class="project-description" data-i18n="nasdaqDescription">Analyse de 25 valeurs IA du NASDAQ, qui croise indicateurs techniques, fondamentaux et comparaisons sectorielles pour repérer vite les opportunités.</p>
-            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li>NASDAQ</li><li data-i18n="financialAnalysisTag">Analyse financière</li></ul>
-            <div class="project-actions">
-              <a class="button button-primary project-link" data-project="nasdaq-ai" href="https://app.powerbi.com/view?r=eyJrIjoiZmY1NTdkZmUtNzhkZC00NDA0LTlmZmQtMzg3ZTM4NzhlNzIyIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Voir le dashboard</span></a>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1sr5UzNa6sIZNnyUDf7bqZILuWZOWprhN/preview" data-title="Documentation — Actions IA NASDAQ" data-title-en="Documentation — NASDAQ AI Stocks"><span data-i18n="readPdfShort">Modop FR</span></button>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1ZaezeX0ZdV0X-bZ8EvCEkDGUsVWAniL8/preview" data-title="Documentation en anglais — Actions IA NASDAQ" data-title-en="English documentation — NASDAQ AI Stocks"><span data-i18n="readEnglishShort">Modop EN</span></button>
-            </div>
-          </div>
-        </article>
-        <article class="project-card" data-category="finance">
-          <div class="project-visual project-media">
-            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Infos Marchés Mondiaux" data-title-en="Preview — Global Market News">
-              <img src="Video/Actualites%20des%20marches%20mondiaux.gif" alt="Aperçu animé — Infos Marchés Mondiaux" data-i18n-alt="marketsVisual" loading="lazy" decoding="async">
-            </button>
-            <span class="visual-caption">GLOBAL MARKET NEWS</span>
-          </div>
-          <div class="project-copy">
-            <p class="project-label" data-i18n="marketsLabel">Finance · Veille des marchés</p>
-            <h3 data-i18n="marketsTitle">Infos Marchés Mondiaux</h3>
-            <p class="project-description" data-i18n="marketsDescription">80 articles financiers classés en 8 catégories et 4 rubriques, pour une veille centralisée qui va à l’essentiel.</p>
-            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li data-i18n="marketNewsTag">Actualité financière</li><li data-i18n="marketAnalysisTag">Marchés mondiaux</li></ul>
-            <div class="project-actions">
-              <a class="button button-primary project-link" data-project="world-markets" href="https://app.powerbi.com/view?r=eyJrIjoiYzY4OTJiMzUtZjA0MC00ZmQxLWE1MmEtMzA4MjA4MzY4M2U5IiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Voir le dashboard</span></a>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1rVNTSHK0zFBOrpowoH1ZJIqTj-AFBBmy/preview" data-title="Documentation — Infos Marchés Mondiaux" data-title-en="Documentation — Global Market News"><span data-i18n="readPdfShort">Modop FR</span></button>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1bSDYAwGoV2TuCCHAkzc0YybBtsgvU4JW/preview" data-title="Documentation en anglais — Infos Marchés Mondiaux" data-title-en="English documentation — Global Market News"><span data-i18n="readEnglishShort">Modop EN</span></button>
-            </div>
-          </div>
-        </article>
-        <article class="project-card" data-category="finance">
-          <div class="project-visual project-media">
-            <button class="project-preview" type="button" aria-label="Agrandir l’aperçu" data-i18n-aria="openPreview" data-title="Aperçu — Listes de suivi boursier" data-title-en="Preview — Stock Market Watchlists">
-              <img src="Video/Listes_de_suivi_boursier_effet.gif" alt="Aperçu animé — Listes de suivi boursier" data-i18n-alt="watchlistsVisual" loading="lazy" decoding="async">
-            </button>
-            <span class="visual-caption">STOCK MARKET WATCHLISTS</span>
-          </div>
-          <div class="project-copy">
-            <p class="project-label" data-i18n="watchlistsLabel">Finance · Analyse boursière</p>
-            <h3 data-i18n="watchlistsTitle">Listes de suivi boursier</h3>
-            <p class="project-description" data-i18n="watchlistsDescription">24 listes de suivi et plus de 25 listes populaires pour comparer cours, variations, volumes et capitalisations d’un coup d’œil.</p>
-            <ul class="tags" aria-label="Thématiques" data-i18n-aria="topicsLabel"><li>Power BI</li><li data-i18n="watchlistsTag">Listes de suivi</li><li data-i18n="marketAnalysisTag">Marchés financiers</li></ul>
-            <div class="project-actions">
-              <a class="button button-primary project-link" data-project="watchlists" href="https://app.powerbi.com/view?r=eyJrIjoiNGFkYjU0ZjItM2VjZC00YWE3LTkzOWMtNWExOGMwN2RjMGYzIiwidCI6IjBkZjg0Mjk3LWZlNWQtNDcyNC1hZjhiLThmNTE4MWFlNDJkNSJ9" target="_blank" rel="noopener"><span data-i18n="viewDashboard">Voir le dashboard</span></a>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1ma_DmhqZYU8yhVb70uoFCjZvntLhA0OR/preview" data-title="Documentation — Listes de suivi boursier" data-title-en="Documentation — Stock Market Watchlists"><span data-i18n="readPdfShort">Modop FR</span></button>
-              <button class="button button-outline pdf-link" type="button" data-pdf="https://drive.google.com/file/d/1H6of542k7WhvbQrWYpEEUC6IxFdcVFZ3/preview" data-title="Documentation en anglais — Listes de suivi boursier" data-title-en="English documentation — Stock Market Watchlists"><span data-i18n="readEnglishShort">Modop EN</span></button>
-            </div>
-          </div>
-        </article>
-        
       </div>
     </section>
 
